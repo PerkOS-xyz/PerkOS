@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 import { GoogleAnalytics } from "./components/GoogleAnalytics";
 import { WebMcpTools } from "./components/WebMcpTools";
 import { publicToolsBootstrapScript } from "./lib/webMcpPublicTools";
+import { PAGE_ORIGIN } from "./lib/pageOrigin";
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -16,7 +17,8 @@ const poppins = Poppins({
   weight: ["400", "500", "600", "700"],
 });
 
-// Both web domains serve the landing; advertise one canonical SEO origin.
+// The origin of the agent contracts this app answers on perkos.xyz. Page
+// canonicals and share URLs use PAGE_ORIGIN instead (see lib/pageOrigin).
 const CANONICAL_URL =
   process.env.NEXT_PUBLIC_CANONICAL_URL ?? "https://perkos.xyz";
 
@@ -25,7 +27,7 @@ const OG_DESC =
   "PerkOS AI gives small businesses a ready-to-work AI team for growth, research, customer support and operations. Start free, no technical skills required.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(CANONICAL_URL),
+  metadataBase: new URL(PAGE_ORIGIN),
   title: {
     default: OG_TITLE,
     template: "%s | PerkOS AI",
@@ -57,7 +59,7 @@ export const metadata: Metadata = {
     siteName: "PerkOS AI",
     title: OG_TITLE,
     description: OG_DESC,
-    url: CANONICAL_URL,
+    url: PAGE_ORIGIN,
     images: [
       { url: "/banner.png", width: 2371, height: 1421, alt: "PerkOS AI: AI teams for small businesses" },
     ],
