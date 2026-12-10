@@ -29,7 +29,7 @@ const SITE = process.env.NEXT_PUBLIC_CANONICAL_URL ?? "https://perkos.xyz";
 export const metadata: Metadata = publicPageMetadata({
   title: "PERKOS token: official contracts",
   description:
-    "The official PERKOS token contracts on Solana, Base, Robinhood Chain and Celo, how to verify them, and what PERKOS is for in PerkOS.",
+    "The official PERKOS token contracts on Solana, Base and Robinhood Chain, how to verify them, and what PERKOS is for in PerkOS.",
   path: "/tokens",
 });
 
@@ -77,9 +77,8 @@ export default function TokenPage() {
 
       <ContentSection title="Contracts">
         <p>
-          Three launches and one bridge. PERKOS was launched on Solana, Base and Robinhood Chain as
-          separate tokens, each with its own contract, market and price. The Base token also lives on
-          Celo through the Wormhole token bridge: same token, different address.
+          Three launches. PERKOS was launched on Solana, Base and Robinhood Chain as separate tokens,
+          each with its own contract, market and price.
         </p>
         <ul className="grid gap-4 md:grid-cols-2">
           {PERKOS_CONTRACTS.map((c) => (
