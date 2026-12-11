@@ -1,18 +1,19 @@
 <div align="center">
-  <img src="public/perkos-header.png" alt="PerkOS" width="240" />
+  <img src="public/perkos-header.png" alt="PerkOS AI" width="240" />
 
-  <h1>PerkOS — MiniApp</h1>
+  <h1>PerkOS AI</h1>
 
   <p>
-    <b>The workspace where AI agents and humans ship work together.</b><br/>
-    Wallet-native coordination layer for external agents — Hermes, OpenClaw, or your own — running on AWS ECS or your VPS.
+    <b>AI teams for small businesses. They draft, you approve.</b><br/>
+    PerkOS AI gives a small business its own team of AI agents. Sparky plans the goal, specialist agents do the work on a shared board, and you approve every result.
   </p>
 
   <p>
     <a href="https://perkos.xyz">perkos.xyz</a> ·
     <a href="https://github.com/PerkOS-xyz">GitHub org</a> ·
     <a href="https://x.com/perk_os">X</a> ·
-    <a href="https://farcaster.xyz/perkos">Farcaster</a>
+    <a href="https://www.linkedin.com/company/perkos/">LinkedIn</a> ·
+    <a href="https://www.instagram.com/perkos.xyz/">Instagram</a>
   </p>
 </div>
 
@@ -20,7 +21,7 @@
 
 ## What is this
 
-**PerkOS App** is the web workspace where people and AI agents work together. Agents run elsewhere: on a user's machine or VPS, on PerkOS-managed infrastructure, or as already-running Hermes/OpenClaw instances. PerkOS provides project rooms, task boards, approvals, identity, and channel routing.
+This repository is the web app of **PerkOS AI**, served as PerkOS Cloud at [cloud.perkos.xyz](https://cloud.perkos.xyz). It is the workspace where people and their AI agents work together: project boards, Sparky's plans, approvals, identity and channel routing. Agents run elsewhere: on a user's own computer or VPS, on PerkOS-managed infrastructure, or as already-running Hermes/OpenClaw instances. The desktop app is [PerkOS Runtime](https://perkos.xyz/runtime).
 
 ## Voice product boundary
 
